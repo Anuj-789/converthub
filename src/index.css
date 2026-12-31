@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum-50: #F6ECF8;
+  --color-plum-100: #E8D5ED;
+  --color-plum-200: #D9BDE1;
+  --color-plum-300: #C197CE;
+  --color-plum-400: #9B4DAD;
+  --color-plum-500: #7A2A8A;
+  --color-plum-600: #5D1C6A;
+  --color-plum-700: #45134F;
+  --color-gold-400: #F2B134;
+  --color-gold-500: #E09F1F;
+  --color-ink: #1E1024;
+  --color-muted: #6B5B73;
+}
+
+html, body, #root { min-height: 100%; }
+body { background: #FBF8FC; color: #1E1024; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
