@@ -21,19 +21,20 @@
 
 ConvertHub is a fast, clean and mobile-friendly web app that puts everyday conversions and calculators in one place. No sign-up, no ads. Pick a tool, type a value and get the result instantly.
 
-It is useful for students, developers, travellers and anyone who needs quick unit conversions, date calculations, live currency rates or weather in one place.
+It is useful for students, developers, travellers and anyone who needs quick unit conversions, date calculations, currency rates or weather in one place.
 
 ## ✨ Features
 
 | Category | Converters |
 |---|---|
 | 📏 Units | Length, Weight, Temperature, Area & Volume, Speed, Storage, Energy & Power |
-| 💱 Live data | Currency (daily reference rates), Weather (current, forecast, history) |
+| 💱 Online data | Currency (daily reference rates), Weather (current, forecast, history) |
 | 🕒 Time | Time Zone, Date Difference, Age Calculator |
 | 🔢 Others | Roman Numerals |
 | 🎓 Academic | CGPA / SGPA ↔ Percentage, Semester SGPA → CGPA (with optional credits) |
 
-Other highlights:
+**Highlights**
+
 - 🎨 Custom plum theme (`#5D1C6A`)
 - 📱 Fully responsive design
 - ⚡ Fast: unit conversions run locally in the browser
@@ -50,36 +51,50 @@ Other highlights:
 - **Contact form:** [Web3Forms](https://web3forms.com/)
 - **Hosting:** Cloudflare Workers (static assets)
 
-## 🚀 Getting Started
+## 💻 Run Locally
 
-### 1. Clone the repository
+**Requirement:** [Node.js](https://nodejs.org/) (LTS version) and [Git](https://git-scm.com/).
+
+**1. Clone the repository**
+
 ```bash
 git clone https://github.com/YOUR-USERNAME/converthub.git
 cd converthub
 ```
 
-### 2. Install dependencies
+**2. Install dependencies**
+
 ```bash
 npm install
 ```
 
-### 3. Set up environment variables
-Create a `.env` file in the project root:
+**3. Add environment variables**
+
+Create a file named `.env` in the project root (same folder as `package.json`):
+
 ```env
 VITE_WEB3FORMS_KEY=your_web3forms_access_key
 ```
 
-### 4. Run locally
+Get a free key from [Web3Forms](https://web3forms.com/). It is only needed for the contact form; the converters work without it.
+
+**4. Start the development server**
+
 ```bash
 npm run dev
 ```
 
-### 5. Build for production
+Open the link shown in the terminal (usually `http://localhost:5173`).
+
+**5. Build for production**
+
 ```bash
 npm run build
 ```
 
-## ☁️ Deployment (Cloudflare)
+The output goes to the `dist` folder. To preview it locally, run `npm run preview`.
+
+## ☁️ Deploy on Cloudflare
 
 ```bash
 npm run build
@@ -89,3 +104,30 @@ npx wrangler deploy
 `wrangler.jsonc` serves the `dist` folder and enables single-page-app routing, so deep links like `/currency` work on refresh.
 
 ## 📂 Project Structure
+
+```text
+converthub/
+├── public/            # Static assets (logo, etc.)
+├── src/
+│   ├── components/    # Reusable UI components
+│   ├── data/          # Config (links, constants)
+│   ├── pages/         # One page per converter
+│   └── App.jsx        # Routes
+├── wrangler.jsonc     # Cloudflare config
+└── package.json
+```
+
+## 👨‍💻 Developed By
+
+**Anuj Gupta** · By: 360
+
+- 💼 LinkedIn: [your-linkedin](https://www.linkedin.com/in/YOUR-USERNAME)
+- 🐙 GitHub: [YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+
+---
+
+<div align="center">
+
+⭐ If you like this project, please give it a star!
+
+</div>
