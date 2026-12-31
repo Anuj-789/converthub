@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/logo.png" alt="ConvertHub Logo" width="120" style="border-radius:50%" />
+<img src="https://media.tenor.com/Doz_0PR3GQkAAAAj/cat-cats.gif" alt="ConvertHub Logo" width="120" style="border-radius:50%" />
 
 # ConvertHub
 
